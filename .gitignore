@@ -1,0 +1,8 @@
+.env
+.env.production
+.terraform/
+*.tfstate
+*.tfstate.*
+.DS_Store
+vendor/
+node_modules/
