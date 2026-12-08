@@ -1,10 +1,10 @@
 # 🎓 Graduation Attendance System — Hybrid Cloud DevOps Infrastructure
 
-[![CI - Build & Security Scan](https://github.com)](https://github.com)
-[![Terraform IaC](https://shields.io)](https://terraform.io)
-[![Kubernetes](https://shields.io)](https://amazon.com)
-[![Docker](https://shields.io)](https://docker.com)
-[![Security Scan](https://shields.io)](https://github.io)
+![Terraform](https://shields.ioIaC-Terraform-623CE4?logo=terraform&logoColor=white)
+![Kubernetes](https://shields.ioOrchestration-AWS_EKS-326CE5?logo=kubernetes&logoColor=white)
+![Docker](https://shields.ioContainer-Docker-2496ED?logo=docker&logoColor=white)
+![Security](https://shields.ioSecurity-Trivy-1904DA?logo=aquasecurity&logoColor=white)
+![Laravel](https://shields.ioTarget_App-Laravel_13-FF2D20?logo=laravel&logoColor=white)
 
 A production-grade, cloud-agnostic DevOps and Infrastructure-as-Code (IaC) blueprint designed for a **Real-Time Graduation Attendance System (Laravel 13)**. 
 
