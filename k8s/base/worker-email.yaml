@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: laravel-worker-email
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: worker-email
+  template:
+    metadata:
+      labels:
+        app: worker-email
+    spec:
+      containers:
+        - name: worker
+          image: ghcr.io/username/graduation-app:latest
+          args: ["worker-email"]
+          envFrom:
+            - secretRef:
+                name: laravel-env-secret
